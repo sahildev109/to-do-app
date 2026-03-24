@@ -53,6 +53,26 @@ function App() {
   return (
     <main className="todo-page">
       <section className="todo-card">
+        <nav className="todo-navbar" aria-label="Main navigation">
+          <div className="brand">
+            <span className="brand-dot" aria-hidden="true"></span>
+            <span>ColorTask</span>
+          </div>
+          <ul>
+            <li>
+              <a href="#" className="active">
+                Tasks
+              </a>
+            </li>
+            <li>
+              <a href="#">Today</a>
+            </li>
+            <li>
+              <a href="#">Done</a>
+            </li>
+          </ul>
+        </nav>
+
         <header className="todo-header">
           <p className="todo-kicker">Simple • Colorful • Productive</p>
           <h1>My To-Do List</h1>
